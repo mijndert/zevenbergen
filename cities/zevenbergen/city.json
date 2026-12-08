@@ -1,0 +1,35 @@
+{
+  "v": 1,
+  "id": "zevenbergen",
+  "name": "Zevenbergen",
+  "title": "Living Zevenbergen",
+  "region": "Zevenbergen and surroundings",
+  "description": "A living miniature of Zevenbergen and the polders around it, built from open data and lit by the real sky.",
+  "tz": "Europe/Amsterdam",
+  "center": { "lat": 51.645, "lon": 4.605 },
+  "bounds": { "south": 51.591, "west": 4.5181, "north": 51.699, "east": 4.6919 },
+  "air": { "lat": 51.96, "lon": 4.44, "nm": 40 },
+  "airport": {
+    "icao": "EHRD",
+    "iata": "RTM",
+    "name": "Rotterdam The Hague",
+    "lat": 51.9569,
+    "lon": 4.4372,
+    "groundM": -5,
+    "geoidM": 43,
+    "runways": [
+      ["06", 51.952099, 4.42824, "24", 51.962799, 4.45508]
+    ]
+  },
+  "view": {
+    "open": { "x": 0, "z": 300, "dist": 2600, "az": 20, "tilt": 30 },
+    "openPhone": { "x": 0, "z": 300, "dist": 3400, "az": 20, "tilt": 32 }
+  },
+  "places": [
+    ["Centrum", { "x": 0, "z": 0, "dist": 1800, "az": 20, "tilt": 36 }],
+    ["Whole area", { "x": 0, "z": 0, "dist": 13200, "az": 0, "tilt": 50 }]
+  ],
+  "text": {
+    "standing": "An independent experiment. Not affiliated with or endorsed by any data provider. Not for navigation, safety or travel decisions."
+  }
+}

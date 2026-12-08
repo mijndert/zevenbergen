@@ -1,0 +1,11 @@
+# syntax=docker/dockerfile:1
+# One image that holds everything: the application and the baked city, for hosts that run a single container
+# with no mounted folders. Built on top of the application image (Dockerfile); cities/zevenbergen/image.sh does both steps.
+#   npm run bake                      once, and again when the map should be refreshed
+#   sh cities/zevenbergen/image.sh    builds living-zevenbergen:bundled
+#   docker run -p 8787:8787 living-zevenbergen:bundled
+# History (data/) lives inside the container unless a volume is mounted at /app/data.
+ARG BASE=living-zevenbergen
+FROM ${BASE}
+ENV HOST=0.0.0.0 PORT=8787
+COPY --chown=node:node web/public/city web/public/city

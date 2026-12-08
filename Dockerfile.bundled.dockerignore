@@ -1,0 +1,7 @@
+*
+!web
+web/*
+!web/public
+web/public/*
+!web/public/city
+**/.DS_Store
